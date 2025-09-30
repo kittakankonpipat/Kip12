@@ -1,0 +1,12 @@
+{
+  "name": "web_api",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "server": "json-server --watch server/db.json --port 4000 --delay 300",
+    "server:open": "start http://localhost:4000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

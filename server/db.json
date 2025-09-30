@@ -1,0 +1,11 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice", "email": "alice@mail.com" },
+    { "id": 2, "name": "Bob",   "email": "bob@mail.com" }
+  ],
+  "products": [
+    { "id": 1, "name": "Keyboard", "price": 990 },
+    { "id": 2, "name": "Mouse",    "price": 590 }
+  ],
+  "orders": []
+}
